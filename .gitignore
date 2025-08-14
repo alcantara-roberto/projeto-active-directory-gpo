@@ -1,0 +1,16 @@
+# Arquivos temporários do sistema
+Thumbs.db
+.DS_Store
+
+# Arquivos de backup
+*.bak
+*.tmp
+*.swp
+
+# Configurações locais de editores
+.vscode/
+.idea/
+
+# Pastas temporárias
+temp/
+tmp/
